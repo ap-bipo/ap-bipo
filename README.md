@@ -95,12 +95,12 @@ Building AI, mobile, web, and IoT products for real-world impact.
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/ap-bipo/APCP" target="_blank">
-        <img src="https://img.shields.io/badge/APCP-VS%20CODE%20EXT-0EA5E9?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=111827" alt="APCP" />
+        <img src="https://img.shields.io/badge/APCP-VS%20CODE%20EXT-09090B?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=27272A" alt="APCP" />
       </a>
       <br />
-      <b>Competitive Programming C++ Judge extension for VS Code (macOS &amp; Windows) with Unlimited Heuristic Mode, Contest Timer &amp; Stress Testing</b>
+      <b>Minimalist B&amp;W Competitive Programming C++ Judge extension for VS Code (macOS &amp; Windows) with Unlimited Heuristic Mode, Contest Timer &amp; Stress Testing</b>
       <br />
-      <sub><code>TypeScript</code> · <code>C++17</code> · <code>Bash</code> · <code>VS Code</code> · <a href="https://github.com/ap-bipo/APCP/raw/main/releases/apcp-1.1.0.vsix">Download .vsix</a> · <a href="https://github.com/ap-bipo/APCP#-tiếng-việt--hướng-dẫn-tải--cài-đặt-từ-a--z">Install Guide</a></sub>
+      <sub><code>TypeScript</code> · <code>C++17</code> · <code>Bash</code> · <code>VS Code</code> · <a href="https://github.com/ap-bipo/APCP/raw/main/releases/apcp-1.2.0.vsix">Download v1.2.0 .vsix</a> · <a href="https://github.com/ap-bipo/APCP#-tiếng-việt--hướng-dẫn-tải--cài-đặt-từ-a--z">Install Guide</a></sub>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/ap-bipo/APDOKU" target="_blank">
