@@ -2,10 +2,10 @@
 
 # Nguyen An Phuoc
 
-### Software Engineer · AI & ML Enthusiast · Competitive Programmer
+### Software Engineer · AI & ML · Competitive Programmer
 
-Student at **Le Quy Don High School for the Gifted** · Da Nang, Vietnam  
-*Driven to build impactful software, edge AI systems, and scientific products for social innovation.*
+Student at **Le Quy Don High School for the Gifted** (Da Nang, Vietnam).  
+Building AI, mobile, web, and IoT products for real-world impact.
 
 <p>
   <a href="https://anphuoc.io.vn" target="_blank">
@@ -29,44 +29,99 @@ Student at **Le Quy Don High School for the Gifted** · Da Nang, Vietnam
 
 ---
 
-## About Me
+## 🚀 Projects & Applications
 
-I am a student developer and researcher focusing on the intersection of **Artificial Intelligence**, **Full-Stack & Mobile Engineering**, **Embedded IoT**, and **Algorithmic Problem Solving**. I enjoy turning technical ideas into accessible, real-world products—ranging from on-device computer vision and smart safety hardware to community web platforms.
-
-- **Focus Areas:** Computer Vision, On-Device ML (TensorFlow Lite / Edge AI), Flutter & Web Engineering, IoT & Embedded Systems, Competitive Programming (C++)
-- **Community:** Head of Organisation at **Bogamis Board Game Club** (Da Nang) · Founder of **The Little Pepper Fund**
-- **Contact:** [anphuoc.ro2009@gmail.com](mailto:anphuoc.ro2009@gmail.com) · [anphuoc.io.vn](https://anphuoc.io.vn)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://soundhp.site/" target="_blank">
+        <img src="https://img.shields.io/badge/NOISY-SOUNDHP.SITE-6366F1?style=for-the-badge&logo=flutter&logoColor=white&labelColor=555555" alt="Noisy (SOUNDHP)" />
+      </a>
+      <br />
+      <b>Audio-first social app (SOUNDHP) for sharing instant voice moments with close friends</b>
+      <br />
+      <sub><code>Flutter</code> · <code>Dart</code> · <code>Supabase</code> · <a href="https://apps.apple.com/vn/app/noisy-make-some-noise/id6795499278?l=vi">App Store</a></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ap-bipo/GreenGIS_Source_Code" target="_blank">
+        <img src="https://img.shields.io/badge/GREENGIS-GITHUB-10B981?style=for-the-badge&logo=flutter&logoColor=white&labelColor=555555" alt="GreenGIS" />
+      </a>
+      <br />
+      <b>AI-powered sustainability app with Gemini Buddy &amp; on-device CV eco-challenges</b>
+      <br />
+      <sub><code>Flutter</code> · <code>Dart</code> · <code>Supabase</code> · <code>TensorFlow Lite</code> · <code>Gemini</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/ap-bipo/APBIKE" target="_blank">
+        <img src="https://img.shields.io/badge/APBIKE-GITHUB-2563EB?style=for-the-badge&logo=raspberrypi&logoColor=white&labelColor=555555" alt="APBIKE" />
+      </a>
+      <br />
+      <b>Smart bike IoT &amp; edge AI safety system with LoRa telemetry, GPS &amp; vision alerts</b>
+      <br />
+      <sub><code>Python</code> · <code>C++</code> · <code>ESP32</code> · <code>LoRa</code> · <code>Raspberry Pi</code> · <code>OpenCV</code></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://bogamis.netlify.app/" target="_blank">
+        <img src="https://img.shields.io/badge/BOGAMIS%20WEB-BOGAMIS.NETLIFY.APP-E11D48?style=for-the-badge&logo=html5&logoColor=white&labelColor=555555" alt="BOGAMIS Web" />
+      </a>
+      <br />
+      <b>Official bilingual hub for BOGAMIS Board Game Club (9+ yrs, 360+ members)</b>
+      <br />
+      <sub><code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code> · <code>Anime.js</code> · <a href="https://github.com/ap-bipo/BOGAMIS_WEB">Source</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://libromind.netlify.app/" target="_blank">
+        <img src="https://img.shields.io/badge/LIBROMIND-LIBROMIND.NETLIFY.APP-8B5CF6?style=for-the-badge&logo=html5&logoColor=white&labelColor=555555" alt="LibroMind" />
+      </a>
+      <br />
+      <b>Accessible AI-assisted library with Google Books &amp; Text-to-Speech audio reader</b>
+      <br />
+      <sub><code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code> · <code>Google Books API</code> · <a href="https://github.com/ap-bipo/AP_LIBRARY">Source</a></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ap-bipo/OLPMTTN_AI" target="_blank">
+        <img src="https://img.shields.io/badge/OLPMTTN%20AI-GITHUB-D97706?style=for-the-badge&logo=jupyter&logoColor=white&labelColor=555555" alt="OLPMTTN AI" />
+      </a>
+      <br />
+      <b>AI Olympiad &amp; ML notebooks for NLP, predictive maintenance &amp; cell classification</b>
+      <br />
+      <sub><code>Python</code> · <code>Jupyter</code> · <code>PyTorch</code> · <code>scikit-learn</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <a href="https://github.com/ap-bipo/APDOKU" target="_blank">
+        <img src="https://img.shields.io/badge/APDOKU-GITHUB-0D9488?style=for-the-badge&logo=javascript&logoColor=white&labelColor=555555" alt="APDOKU" />
+      </a>
+      <br />
+      <b>Interactive Sudoku web game with backtracking generator, notes &amp; dark/light mode</b>
+      <br />
+      <sub><code>JavaScript</code> · <code>HTML5</code> · <code>CSS3</code> · <code>Anime.js</code></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Featured Projects
+## 🏆 Selected Honors & Achievements
 
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🌱 GreenGIS** | Cross-platform mobile app gamifying environmental sustainability with **Google Gemini AI Buddy**, real-time **on-device Computer Vision** eco-challenges, interactive flashcards, and Supabase auth/database. | `Flutter` `Dart` `Supabase` `TensorFlow Lite` `Gemini API` | [Source](https://github.com/ap-bipo/GreenGIS_Source_Code) |
-| **🚲 APBIKE** | Smart bike safety & IoT telemetry system combining **ESP32/Arduino** (433 MHz LoRa, GPS, RFID access control, SoftAP live dashboard) with **Raspberry Pi IMX500** edge AI vision, OCR, Vietnamese voice alerts, and emergency notifications. | `Python` `C++` `ESP32` `LoRa` `Raspberry Pi` `OpenCV` `Tesseract` | [Source](https://github.com/ap-bipo/APBIKE) |
-| **🎲 BOGAMIS Web** | Official bilingual (VI/EN) digital hub for the **BOGAMIS Board Game Club** (9+ years, 360+ members, 30+ events) featuring glassmorphism UI, dynamic theming, and smooth Anime.js v4 micro-interactions. | `HTML5` `CSS3` `JavaScript` `Anime.js` `i18n` | [Live Demo](https://bogamis.netlify.app/) · [Source](https://github.com/ap-bipo/BOGAMIS_WEB) |
-| **📚 LibroMind** | Accessible online reading & audio library integrating **Google Books**, customizable typography, Text-to-Speech playback, and mood-aware AI book recommendations. | `HTML5` `CSS3` `JavaScript` `Google Books API` `Web Speech` | [Live Demo](https://libromind.netlify.app/) · [Source](https://github.com/ap-bipo/AP_LIBRARY) |
-| **🧠 AI Olympiad Notebooks** | Competition machine learning & data science notebooks covering **NLP**, **predictive maintenance**, and **cell classification** for regional AI challenges. | `Python` `Jupyter` `PyTorch` `scikit-learn` | [Source](https://github.com/ap-bipo/OLPMTTN_AI) |
-| **🔢 APDOKU** | Interactive Sudoku web application featuring a backtracking puzzle generator, notes mode, mistake tracking, live timer, dark/light themes, and Anime.js animations. | `JavaScript` `HTML5` `CSS3` `Anime.js` | [Source](https://github.com/ap-bipo/APDOKU) |
-
----
-
-## Selected Honors & Achievements
-
-- **VOAI (Vietnam Olympiad in Artificial Intelligence)** — National Selection Round participant for the International Olympiad in Artificial Intelligence (IOAI)
-- **ICPC Vietnam National Contest** — Top 27% nationally (`133/490`, 2025) and Top 37% (`165/446`, 2024) competing against collegiate teams
-- **DUT Code League** — **1st Prize** in ICPC-style competitive programming contest (Da Nang University of Technology)
-- **Central Highlands & South Central Regional Olympiad in Informatics** — **1st Prize** (2024), **2nd Prize** (2025), and **Honour Award** in AI Challenge (2025)
-- **Young Informatics Competition (Scientific Product Track)** — **1st Prize (Champion)** Municipal (2025) & **3rd Prize** Central Regional (2025, 2026)
+- **VOAI (Vietnam Olympiad in Artificial Intelligence)** — National Selection Round participant (IOAI selection)
+- **ICPC Vietnam National Contest** — Top 27% (`133/490`, 2025) & Top 37% (`165/446`, 2024) against collegiate teams
+- **DUT Code League** — **1st Prize** in ICPC-style competitive programming contest
+- **Central Highlands & South Central Regional Olympiad** — **1st Prize** (2024), **2nd Prize** (2025) & **Honour Award** in AI Challenge (2025)
+- **Young Informatics Competition (Scientific Product)** — **1st Prize** Municipal (2025) & **3rd Prize** Central Regional (2025, 2026)
 - **Innovation & Entrepreneurship** — **Top 30 National Finalist**, SAGE Vietnam · **Promising Idea Award**, VNUK Innovation Challenge (2026)
 
 ---
 
-## Technical Stack
+## 🛠️ Tech Stack
 
-#### Languages
 <p>
+  <b>Languages:</b><br />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
@@ -76,8 +131,8 @@ I am a student developer and researcher focusing on the intersection of **Artifi
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-#### AI, Machine Learning & Computer Vision
 <p>
+  <b>AI, ML &amp; Vision:</b><br />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TensorFlow_%26_TFLite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
@@ -86,8 +141,8 @@ I am a student developer and researcher focusing on the intersection of **Artifi
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
 </p>
 
-#### Mobile, Web & Backend
 <p>
+  <b>Mobile, Web &amp; Backend:</b><br />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -98,17 +153,11 @@ I am a student developer and researcher focusing on the intersection of **Artifi
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-#### Embedded, IoT & Tools
 <p>
+  <b>Embedded, IoT &amp; Tools:</b><br />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
   <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
-
----
-
-<div align="center">
-  <sub>Open to collaborating on AI/ML research, open-source software, and social-impact engineering projects.</sub>
-</div>
